@@ -6,6 +6,8 @@ Mkt3L10n.AccountAnalyzerChart = {
   Trend: "Trend3",
   Trend: "Trend4",
   Trend: "Trend5",
+  Trend: "Trend6",
+  Trend: "Trend7",
   Opportunity: "Opportunity",
   Interactions: "Interactions",
   Week_Of_Date_Interaction: "<b>Week of {0} - ({1} interaction{2})</b> ",
